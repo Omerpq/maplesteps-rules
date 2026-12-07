@@ -1,11 +1,24 @@
 {
-  "version": "2026-11-26",
-  "last_checked": "2026-11-26T16:27:24.902Z",
+  "version": "2026-12-07",
+  "last_checked": "2026-12-07T18:32:44.678Z",
   "source_urls": [
     "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
     "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
   ],
   "entries": [
+    {
+      "date": "2026-12-07",
+      "category": "Provincial Nominee Program (PNP)",
+      "invitations": 717,
+      "crs_cutoff": 688,
+      "draw_number": 457,
+      "invited": 717,
+      "cutoff": 688,
+      "source_urls": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
+        "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
+      ]
+    },
     {
       "date": "2026-11-26",
       "category": "STEM occupations",
@@ -144,19 +157,6 @@
       "draw_number": 446,
       "invited": 2000,
       "cutoff": 518,
-      "source_urls": [
-        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
-        "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
-      ]
-    },
-    {
-      "date": "2026-09-28",
-      "category": "Provincial Nominee Program (PNP)",
-      "invitations": 733,
-      "crs_cutoff": 725,
-      "draw_number": 445,
-      "invited": 733,
-      "cutoff": 725,
       "source_urls": [
         "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
         "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
