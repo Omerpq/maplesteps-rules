@@ -1,11 +1,24 @@
 {
-  "version": "2026-12-07",
-  "last_checked": "2026-12-07T18:32:44.678Z",
+  "version": "2026-12-09",
+  "last_checked": "2026-12-09T19:59:50.290Z",
   "source_urls": [
     "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
     "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
   ],
   "entries": [
+    {
+      "date": "2026-12-09",
+      "category": "Canadian Experience Class",
+      "invitations": 6000,
+      "crs_cutoff": 550,
+      "draw_number": 458,
+      "invited": 6000,
+      "cutoff": 550,
+      "source_urls": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
+        "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
+      ]
+    },
     {
       "date": "2026-12-07",
       "category": "Provincial Nominee Program (PNP)",
@@ -144,19 +157,6 @@
       "draw_number": 447,
       "invited": 3500,
       "cutoff": 476,
-      "source_urls": [
-        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
-        "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
-      ]
-    },
-    {
-      "date": "2026-09-29",
-      "category": "Canadian Experience Class",
-      "invitations": 2000,
-      "crs_cutoff": 518,
-      "draw_number": 446,
-      "invited": 2000,
-      "cutoff": 518,
       "source_urls": [
         "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
         "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
