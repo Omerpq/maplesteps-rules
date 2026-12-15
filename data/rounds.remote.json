@@ -1,11 +1,24 @@
 {
-  "version": "2026-12-09",
-  "last_checked": "2026-12-09T19:59:50.290Z",
+  "version": "2026-12-15",
+  "last_checked": "2026-12-15T00:38:32.824Z",
   "source_urls": [
     "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
     "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
   ],
   "entries": [
+    {
+      "date": "2026-12-14",
+      "category": "General (no program specified)",
+      "invitations": 2,
+      "crs_cutoff": 367,
+      "draw_number": 459,
+      "invited": 2,
+      "cutoff": 367,
+      "source_urls": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
+        "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
+      ]
+    },
     {
       "date": "2026-12-09",
       "category": "Canadian Experience Class",
@@ -144,19 +157,6 @@
       "draw_number": 448,
       "invited": 752,
       "cutoff": 772,
-      "source_urls": [
-        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
-        "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
-      ]
-    },
-    {
-      "date": "2026-10-01",
-      "category": "Trade occupations",
-      "invitations": 3500,
-      "crs_cutoff": 476,
-      "draw_number": 447,
-      "invited": 3500,
-      "cutoff": 476,
       "source_urls": [
         "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
         "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
