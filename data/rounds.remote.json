@@ -1,11 +1,24 @@
 {
-  "version": "2026-12-16",
-  "last_checked": "2026-12-16T16:43:53.944Z",
+  "version": "2026-12-18",
+  "last_checked": "2026-12-18T12:00:46.048Z",
   "source_urls": [
     "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
     "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
   ],
   "entries": [
+    {
+      "date": "2026-12-17",
+      "category": "General (no program specified)",
+      "invitations": 500,
+      "crs_cutoff": 518,
+      "draw_number": 461,
+      "invited": 500,
+      "cutoff": 518,
+      "source_urls": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
+        "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
+      ]
+    },
     {
       "date": "2026-12-16",
       "category": "French language proficiency (Version 1)",
@@ -144,19 +157,6 @@
       "draw_number": 450,
       "invited": 5000,
       "cutoff": 435,
-      "source_urls": [
-        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
-        "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
-      ]
-    },
-    {
-      "date": "2026-10-15",
-      "category": "Canadian Experience Class",
-      "invitations": 2500,
-      "crs_cutoff": 519,
-      "draw_number": 449,
-      "invited": 2500,
-      "cutoff": 519,
       "source_urls": [
         "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html",
         "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
